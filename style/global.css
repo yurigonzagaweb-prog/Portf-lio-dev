@@ -38,7 +38,13 @@
 }
 
 body{
-    background-color: var(--gray-400);
+    background-color: var(--gray-500);
+    
+}
+
+main {
+    width: 100%;
+    padding-inline: 163px;
     
 }
 
@@ -89,8 +95,3 @@ h1 {
 }
 
 
-main section {
-    .bg-section-one {
-        background-color: var(--gray-500);
-    }
-}

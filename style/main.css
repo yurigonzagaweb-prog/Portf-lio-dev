@@ -1,0 +1,49 @@
+#cads {
+    margin-bottom: 84px;
+}
+
+.title-section {
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 56px;
+
+
+}
+
+
+.title-section .subtitle {
+    color: var(--red);
+    margin-bottom: 8px;
+}
+
+
+.imgs {
+    grid-template-columns: repeat(3, 1fr);
+    
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: var(--gray-400);
+    
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 100%px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.span-card {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 21px;
+}
