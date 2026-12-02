@@ -9,3 +9,19 @@
 .gap-24 {
     gap: 24px;
 }
+
+
+
+.title-section {
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 56px;
+
+
+}
+
+
+.title-section .subtitle {
+    color: var(--red);
+    margin-bottom: 8px;
+}
