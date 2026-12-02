@@ -1,0 +1,46 @@
+.header-content {
+    width: 100%;
+    max-width: 680px;
+    text-align: center;
+    padding-block: 120px;
+    padding-inline: 16px;
+    margin-inline: auto;
+    
+   
+}
+
+
+header img {
+    display: flex;
+    justify-content: center;
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    margin-inline: auto;
+    
+   
+}
+
+
+h1 {
+    font: var(--title-lg);
+    color: var(--gray-100);
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+
+.subtitle {
+    font: var(--subtitle);
+    color: var(--gray-200);
+    margin-top: 56px;
+    margin-bottom: 0px;
+}
+.markt-read {
+    color: var(--red);
+
+}
+
+
+
+

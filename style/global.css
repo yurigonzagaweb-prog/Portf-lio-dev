@@ -21,7 +21,7 @@
     --gray-500: #16181D;
     --gray-600: #0D0E11;
 
-    --font-family-title: "Maven Pro", sans-serif;
+    --font-family-title: "Asap", sans-serif;
     --title-lg: 700 56px/120% var(--font-family-title);
     --title-md: 700 24px/120% var(--font-family-title);
     --title-sm: 700 16px/120% var(--font-family-title);
@@ -33,7 +33,6 @@
     --text-md: 400 16px/140% var(--font-family-name);
     --text-sm: 400 14px/140% var(--font-family-name);
 
-    
 
 
 }
@@ -44,31 +43,47 @@ body{
 }
 
 h1 {
-    font-family: var(--title-lg) ;
+    font: var(--title-lg) ;
 }
 
 .subtitle {
-    font-family: var(--subtitle);
+    font: var(--subtitle);
 }
 
 
 .--title-md {
-    font-family: var(--title-md);
+    font: var(--title-md);
     color: var(--gray-100);
 }
 
 
 .title-sm {
-    font-family: var(--title-sm);
+    font: var(--title-sm);
     color: var(--gray-100);
 }
 
 .text-md {
-    font-family: var(--text-md);
+    font: var(--text-md);
     color: var(--gray-300);
 }
 
 .text-sm {
-    font-family: var(--text-sm);
+    font: var(--text-sm);
     color: var(--gray-200);
+}
+
+.container {
+    width: 100%;
+    max-width: 1366px;
+    margin-inline: auto;
+
+    
+}
+
+.img-bg {
+    max-width: 100%;
+    background-image: url("../assets/Background_Intro.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+   
 }
