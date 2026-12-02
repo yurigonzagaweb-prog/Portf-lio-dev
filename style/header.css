@@ -45,8 +45,45 @@
 }
 
 
+ul {
+
+    width: 100%;
+    max-width: 754px;
+    margin-top: 80px;
+    gap: 16px;
+    display: flex;
+    justify-content: center;
+    
+    
+   
+}
 
 
+li {
+    gap: 16px;
+    list-style: none;
+
+    .icon-html {
+        color: var(--red);
+    }
+    
+}
 
 
+.tag-tec {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--gray-400);
+    background-color: var(--gray-400);
+    border-radius: 999px;
+    padding-block: 4px;
+    padding-inline: 16px;
 
+    
+}
+
+.arrow-one {
+    margin-top: 94px;
+    margin-bottom: 57px;
+}

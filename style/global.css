@@ -87,3 +87,10 @@ h1 {
     background-size: cover;
    
 }
+
+
+main section {
+    .bg-section-one {
+        background-color: var(--gray-500);
+    }
+}
