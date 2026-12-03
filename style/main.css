@@ -17,7 +17,14 @@
     border-radius: 12px;
     background-color: var(--gray-400);
     
+    
 }
+
+.card:hover {
+    border: 1px solid var(--gray-300);
+
+}
+
 
 .card img {
     display: block;
@@ -36,5 +43,8 @@ p {
     margin-bottom: 21px;
 }
 
-
+.title-section .subtitle {
+    margin-bottom: 8px;
+    color: var(--red);
+} 
  
