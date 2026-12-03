@@ -96,3 +96,11 @@ h1 {
 }
 
 
+/*.bg-end {
+    max-height: 100%;
+    background-image: url(../assets/Background_Contacts.png);
+    background-size: cover;
+    background-repeat: no-repeat; 
+}
+   
+    
